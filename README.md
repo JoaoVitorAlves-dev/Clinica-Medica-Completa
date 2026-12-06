@@ -124,9 +124,9 @@ Authorization: Bearer SEU_ACCESS_TOKEN
 curl -X POST http://localhost:8080/usuarios/registrar \
   -H 'Content-Type: application/json' \
   -d '{
-    "nome": "Ana Clara Dias",
+    "nome": "João Vitor Alves",
     "cpf": "12345678901",
-    "email": "ana@example.com",
+    "email": "joao@example.com",
     "password": "uma-senha-forte"
   }'
 ```
@@ -139,9 +139,9 @@ curl -X POST http://localhost:8080/usuarios/registrar \
 curl -X POST http://localhost:8080/usuarios/logar \
   -H 'Content-Type: application/json' \
   -d '{
-    "nome": "Ana Clara Dias",
+    "nome": "João Vitor Alves",
     "cpf": "12345678901",
-    "email": "ana@example.com",
+    "email": "joao@example.com",
     "password": "uma-senha-forte"
   }'
 ```
